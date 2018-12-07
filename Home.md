@@ -107,9 +107,12 @@ _****Vídeos Relacionados****_
 
 * **[2- **Tutorial de CSS3 .**](https://www.youtube.com/watch?v=CUxH_rWSI1k)**
 
-* **[3- **Curso de HTML5 .**](https://www.youtube.com/watch?v=dntYqEoozR4)**
+* **[3- **Curso de CSS3 Avanzado (Premium) .**](https://www.youtube.com/watch?v=UeU6iAalGkk)**
 
-* **[4- **Tutorial de HTML5 .**](https://www.youtube.com/watch?v=dUaRqfi0AM0)**
+* **[4- **Tutorial práctico de CSS3 .**](https://www.youtube.com/watch?v=pp2aNmvM9Bw)**
+
+
+https://i.blogs.es/544e7d/650_1000_javascript_logo/450_1000.png![](https://i.blogs.es/544e7d/650_1000_javascript_logo/450_1000.png)
 
 
 
