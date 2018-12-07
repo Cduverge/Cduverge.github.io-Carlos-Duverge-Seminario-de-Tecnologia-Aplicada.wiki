@@ -48,7 +48,7 @@ _**Referencias**_
 
 _****Vídeos Relacionados****_
 
-* **[1- **Introducción A HTML5 .**](<a hrefhttps://www.youtube.com/watch?v=_93kDSPlKIM)** 
+* **[1- **Introducción A HTML5 .**](a href=https://www.youtube.com/watch?v=_93kDSPlKIM target="blank")** <a href="URLDELENLACE" target="_blank"><img src="URLDELAIMAGEN" /></a>
 
 * **[2- **Paginas Web desde Cero, HTML5 .**](https://www.tutellus.com/tecnologia/desarrollo-web/programacion-web-desde-cero-html5-css3-y-javascript-12566)**
 
