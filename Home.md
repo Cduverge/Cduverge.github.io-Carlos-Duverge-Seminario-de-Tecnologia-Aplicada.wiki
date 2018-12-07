@@ -56,7 +56,7 @@ _****Vídeos Relacionados****_
 
 * **[4- **Tutorial de HTML5 .**](https://www.youtube.com/watch?v=dUaRqfi0AM0)**
 
-<a href="enlacepagina.html">Enlace a otra página</a>
+
 
 <a href="paginadestino.html" target="_blank">Clic aquí</a>
 
