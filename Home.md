@@ -48,15 +48,17 @@ _**Referencias**_
 
 _****Vídeos Relacionados****_
 
-* **[1- **Introducción A HTML5 .**] <a href="https://www.youtube.com/watch?v=_93kDSPlKIM" target="blank")** 
-
-                                    <a href="URLDELENLACE" target="_blank"><img src="URLDELAIMAGEN" /></a>
+* **[1- **Introducción A HTML5 .**](https://www.youtube.com/watch?v=_93kDSPlKIM)**                                   
 
 * **[2- **Paginas Web desde Cero, HTML5 .**](https://www.tutellus.com/tecnologia/desarrollo-web/programacion-web-desde-cero-html5-css3-y-javascript-12566)**
 
 * **[3- **Curso de HTML5 .**](https://www.youtube.com/watch?v=dntYqEoozR4)**
 
 * **[4- **Tutorial de HTML5 .**](https://www.youtube.com/watch?v=dUaRqfi0AM0)**
+
+<a href="enlacepagina.html">Enlace a otra página</a>
+
+
 
 
 
