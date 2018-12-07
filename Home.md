@@ -25,3 +25,9 @@ Nuevos elementos en HTML5 que establece una serie de elementos y atributos que r
 el uso típico de los sitios web modernos,también algunos de ellos son técnicamente similares a 
 las etiquetas div y span, pero tienen un significado semántico, como por ejemplo nav
 (bloque de navegación del sitio web) y footer.
+
+
+Referencias
+
+[HyperTextual](https://hipertextual.com/archivo/2013/05/entendiendo-html5-guia-para-principiantes/)
+[Desarrollo Web](https://desarrolloweb.com/articulos/que-es-html5.html)
