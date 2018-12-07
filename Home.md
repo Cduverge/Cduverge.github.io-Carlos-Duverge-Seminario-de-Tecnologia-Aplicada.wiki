@@ -58,8 +58,6 @@ _****Vídeos Relacionados****_
 
 
 
-<a href="paginadestino.html" target="_blank">Clic aquí</a>
-
 
 
 
