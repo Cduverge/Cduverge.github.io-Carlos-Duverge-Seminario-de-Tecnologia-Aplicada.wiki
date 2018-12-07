@@ -1,1 +1,27 @@
+
+***
+
+
   ![](https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/HTML5_logo_and_wordmark.svg/250px-HTML5_logo_and_wordmark.svg.png)
+
+
+  HTML 5
+
+HTML5 (HyperText Markup Language, versión 5) es la quinta revisión importante del lenguaje básico 
+de la World Wide Web, HTML. HTML5 especifica dos variantes de sintaxis para HTML: una «clásica», 
+HTML (text/html), conocida como HTML5, y una variante XHTML conocida como sintaxis XHTML5 que 
+deberá servirse con sintaxis XML (application/xhtml+xml).1​2​ Esta es la primera vez que HTML y 
+XHTML se han desarrollado en paralelo. 
+
+
+La versión definitiva de la quinta revisión del estándar se publicó en octubre de 2014.3​
+Al no ser reconocido en viejas versiones de navegadores por sus nuevas etiquetas, 
+se recomienda al usuario común actualizar su navegador a la versión más nueva, para 
+poder disfrutar de todo el potencial que provee HTML5. El desarrollo de este lenguaje
+de marcado es regulado por el Consorcio W3C.
+
+
+Nuevos elementos en HTML5 que establece una serie de elementos y atributos que reflejan 
+el uso típico de los sitios web modernos,también algunos de ellos son técnicamente similares a 
+las etiquetas div y span, pero tienen un significado semántico, como por ejemplo nav
+(bloque de navegación del sitio web) y footer.
